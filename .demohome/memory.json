@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-02T13:44:15.790Z",
+  "notes": [
+    {
+      "id": "note-mx66g5o6-1",
+      "text": "我偏好简洁的回答，结论放在最前面。",
+      "tags": [
+        "preference"
+      ],
+      "source": "user",
+      "ts": "2026-12-02T13:44:15.798Z"
+    }
+  ],
+  "turns": [
+    {
+      "id": "turn-mx66g5o7-2",
+      "user": "记住：我偏好简洁的回答，结论放在最前面。",
+      "assistant": "已记住：\"我偏好简洁的回答，结论放在最前面。\"（标签 preference）。\n（另检索到 1 条历史记忆作为上下文）",
+      "skill": "memo.add",
+      "meta": {
+        "composer": "offline"
+      },
+      "ts": "2026-12-02T13:44:15.799Z"
+    },
+    {
+      "id": "turn-mx66g5oa-3",
+      "user": "算一下：(128*3 + 46) / 5",
+      "assistant": "计算结果是 86（表达式 (128*3 + 46) / 5）。\n（另检索到 1 条历史记忆作为上下文）",
+      "skill": "calc.eval",
+      "meta": {
+        "composer": "offline"
+      },
+      "ts": "2026-12-02T13:44:15.802Z"
+    },
+    {
+      "id": "turn-mx66g5os-4",
+      "user": "看看 README.md，给我一个摘要",
+      "assistant": "文件 README.md 共 95 行、2673 字符，最长行 244 字符。\n（另检索到 3 条历史记忆作为上下文）",
+      "skill": "file.digest",
+      "meta": {
+        "composer": "offline"
+      },
+      "ts": "2026-12-02T13:44:15.820Z"
+    },
+    {
+      "id": "turn-mx66g5p1-5",
+      "user": "我之前说过我的回答偏好是什么？",
+      "assistant": "在本地记忆中找到 4 条相关记录：\n· [turn] Q:记住：我偏好简洁的回答，结论放在最前面。 / A:已记住：\"我偏好简洁的回答，结论放在最前面。\"（标签 preference）。\n（另检索到 1 条历史记忆\n· [note] 我偏好简洁的回答，结论放在最前面。\n· [turn] Q:看看 README.md，给我一个摘要 / A:文件 README.md 共 95 行、2673 字符，最长行 244 字符。\n（另检索到 3 条历史记忆作\n（另检索到 4 条历史记忆作为上下文）",
+      "skill": "memo.search",
+      "meta": {
+        "composer": "offline"
+      },
+      "ts": "2026-12-02T13:44:15.829Z"
+    }
+  ],
+  "skillStats": {
+    "memo.add": {
+      "calls": 1,
+      "failures": 0
+    },
+    "calc.eval": {
+      "calls": 1,
+      "failures": 0
+    },
+    "file.digest": {
+      "calls": 1,
+      "failures": 0
+    },
+    "memo.search": {
+      "calls": 1,
+      "failures": 0
+    }
+  }
+}
