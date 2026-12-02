@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-02T13:44:01.051Z",
+  "notes": [],
+  "turns": [
+    {
+      "id": "turn-mx66fuk8-1",
+      "user": "算一下：(128*3 + 46) / 5",
+      "assistant": "结论：86。依据：calc.eval OK 结果。",
+      "skill": "calc.eval",
+      "meta": {
+        "composer": "ollama:qwen2.5:3b"
+      },
+      "ts": "2026-12-02T13:44:01.400Z"
+    }
+  ],
+  "skillStats": {
+    "calc.eval": {
+      "calls": 1,
+      "failures": 0
+    }
+  }
+}

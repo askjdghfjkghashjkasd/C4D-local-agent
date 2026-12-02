@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-02T13:42:34.986Z",
+  "notes": [
+    {
+      "id": "note-mx66eh1j-1",
+      "text": "我偏好简洁的回答，结论放在最前面。",
+      "tags": [
+        "preference"
+      ],
+      "source": "user",
+      "ts": "2026-12-02T13:42:57.223Z"
+    }
+  ],
+  "turns": [
+    {
+      "id": "turn-mx66dzvy-1",
+      "user": "算一下：(128*3 + 46) / 5",
+      "assistant": "执行了 1 个技能，成功 0 个、失败 1 个。\n⚠ calc.eval 失败：缺少右括号",
+      "skill": "calc.eval",
+      "meta": {
+        "composer": "offline"
+      },
+      "ts": "2026-12-02T13:42:34.990Z"
+    },
+    {
+      "id": "turn-mx66e8du-1",
+      "user": "算一下：(128*3 + 46) / 5",
+      "assistant": "计算结果是 86（表达式 (128*3 + 46) / 5）。\n（另检索到 1 条历史记忆作为上下文）",
+      "skill": "calc.eval",
+      "meta": {
+        "composer": "offline"
+      },
+      "ts": "2026-12-02T13:42:46.002Z"
+    },
+    {
+      "id": "turn-mx66eh1n-2",
+      "user": "记住：我偏好简洁的回答，结论放在最前面。",
+      "assistant": "已记住：\"我偏好简洁的回答，结论放在最前面。\"（标签 preference）。\n（另检索到 2 条历史记忆作为上下文）",
+      "skill": "memo.add",
+      "meta": {
+        "composer": "offline"
+      },
+      "ts": "2026-12-02T13:42:57.227Z"
+    },
+    {
+      "id": "turn-mx66eh1q-3",
+      "user": "算一下：(128*3 + 46) / 5",
+      "assistant": "计算结果是 86（表达式 (128*3 + 46) / 5）。\n（另检索到 3 条历史记忆作为上下文）",
+      "skill": "calc.eval",
+      "meta": {
+        "composer": "offline"
+      },
+      "ts": "2026-12-02T13:42:57.230Z"
+    },
+    {
+      "id": "turn-mx66eh24-4",
+      "user": "看看 README.md，给我一个摘要",
+      "assistant": "执行了 1 个技能，成功 0 个、失败 1 个。\n（另检索到 4 条历史记忆作为上下文）\n⚠ file.digest 失败：ENOENT: no such file or directory, stat 'D:\\.cogseed\\userWorkSpace\\我的所有任务\\C4D-local-agent\\README.md'",
+      "skill": "file.digest",
+      "meta": {
+        "composer": "offline"
+      },
+      "ts": "2026-12-02T13:42:57.244Z"
+    },
+    {
+      "id": "turn-mx66eh2h-5",
+      "user": "我之前说过我的回答偏好是什么？",
+      "assistant": "在本地记忆中找到 5 条相关记录：\n· [turn] Q:记住：我偏好简洁的回答，结论放在最前面。 / A:已记住：\"我偏好简洁的回答，结论放在最前面。\"（标签 preference）。\n（另检索到 2 条历史记忆\n· [note] 我偏好简洁的回答，结论放在最前面。\n· [turn] Q:看看 README.md，给我一个摘要 / A:执行了 1 个技能，成功 0 个、失败 1 个。\n（另检索到 4 条历史记忆作为上下文）\n⚠ file.di\n（另检索到 4 条历史记忆作为上下文）",
+      "skill": "memo.search",
+      "meta": {
+        "composer": "offline"
+      },
+      "ts": "2026-12-02T13:42:57.257Z"
+    }
+  ],
+  "skillStats": {
+    "calc.eval": {
+      "calls": 3,
+      "failures": 1
+    },
+    "memo.add": {
+      "calls": 1,
+      "failures": 0
+    },
+    "file.digest": {
+      "calls": 1,
+      "failures": 1
+    },
+    "memo.search": {
+      "calls": 1,
+      "failures": 0
+    }
+  }
+}
